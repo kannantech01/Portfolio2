@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f7f8fc;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #fff;
+  padding: 20px;
+  border-right: 1px solid #eee;
+}
+
+.profile img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.profile h2 {
+  font-size: 20px;
+  margin: 10px 0 5px;
+}
+
+.profile p {
+  font-size: 14px;
+  color: #777;
+}
+
+.info h3 {
+  margin-top: 20px;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.info ul {
+  list-style: none;
+}
+
+.bar {
+  display: block;
+  background: #ddd;
+  height: 6px;
+  margin: 5px 0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: orange;
+}
+
+.extras li {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.download {
+  margin-top: 15px;
+  background: orange;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.intro .text {
+  max-width: 50%;
+}
+
+.intro h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.highlight {
+  color: orange;
+}
+
+.intro p {
+  margin: 10px 0 20px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.intro .btn {
+  padding: 10px 20px;
+  background: orange;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.intro .photo img {
+  width: 250px;
+}
+
+.services {
+  margin-top: 50px;
+}
+
+.services h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.service {
+  background: #fff;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+  font-weight: bold;
+}
